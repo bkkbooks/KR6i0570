@@ -1,0 +1,268 @@
+canonical_identifier: bkk:krp/KR6i0570/X/v1
+canonical_location: https://kanripo.org/bkk/KR6i0570/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 圓覺經近釋
+  identifiers:
+    krp: KR6i0570
+    cbeta: X10n0259
+    cbeta_old_id: X10n0259
+    authorityid: CA0003873
+    json_key: X0259
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X10/X10n0259.xml
+    old_id: X10n0259
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0570_000-X.yaml, hash: 'sha256:115acecd2e8ba262bf54a10569474419e5712507df7e12e3ab4ae184d3858ef7'}
+  - {seq: 1, filename: KR6i0570_001-X.yaml, hash: 'sha256:f3f3fb3d3ab03b93c576d4084535a344d986aff4d0478ca88c64bdf5762a63f7'}
+  - {seq: 2, filename: KR6i0570_002-X.yaml, hash: 'sha256:0a2416f9bae55002541f413b5a178c5da21441ce90da948407471d272b55a008'}
+  - {seq: 3, filename: KR6i0570_003-X.yaml, hash: 'sha256:d8bf2258fdc0033e6f6866770ef292964f172722086b0bf14fca0290c1a0cf76'}
+  - {seq: 4, filename: KR6i0570_004-X.yaml, hash: 'sha256:23e9a695618013800e86903dc73e046be7a4cb722ce0a57a877f9ac0ece59288'}
+  - {seq: 5, filename: KR6i0570_005-X.yaml, hash: 'sha256:9df186807df88fda3641c4121485f79c828e2192c44dc3d6a6f136e2c3a95e77'}
+  - {seq: 6, filename: KR6i0570_006-X.yaml, hash: 'sha256:e3e47ad60bee20a7231745fe7080b2af2394ff1144696ad2bf3929c8ac2f9187'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0570_000-X.markers.yaml, hash: 'sha256:bf8cd8effb27d25a2ed29bca5d54dfdd943da63d1ae0fe786cfae06d04a0c467'}
+  - {seq: 1, role: markers, filename: assets/KR6i0570_001-X.markers.yaml, hash: 'sha256:cfe148c5097e0a6930265209738b9a9b060bcc6922dda92a849dfe7b4077a4c3'}
+  - {seq: 2, role: markers, filename: assets/KR6i0570_002-X.markers.yaml, hash: 'sha256:6f58a29c775ca31c18910281e8c28326779cc5b9a34dbb760a5e52a7435c74ed'}
+  - {seq: 3, role: markers, filename: assets/KR6i0570_003-X.markers.yaml, hash: 'sha256:e76a11eeec09cc4f42afde888948baef817f69122c43077f46b38c6517133206'}
+  - {seq: 4, role: markers, filename: assets/KR6i0570_004-X.markers.yaml, hash: 'sha256:7b59a2a1bc2a917744fe2945d0dce662b89345f8dd6e34edeb04cbf4e34e23cf'}
+  - {seq: 5, role: markers, filename: assets/KR6i0570_005-X.markers.yaml, hash: 'sha256:973638205e68d26eb29a4b8c170646b4faf3468be74cf7a71dbe5587ffb72758'}
+  - {seq: 6, role: markers, filename: assets/KR6i0570_006-X.markers.yaml, hash: 'sha256:d4dce57545ede39a6f88073665110378f6185cd1b26768f8cdb3b9f26255a0b2'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0570_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 8555
+  label: 大方廣圓覺脩多羅了義經近釋卷一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0570_X_001-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 經題
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0570_X_001-mulu-2
+    span:
+    - body
+    - 904
+    - 904
+  label: 譯師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0570_X_001-mulu-3
+    span:
+    - body
+    - 1003
+    - 1003
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0570_X_001-mulu-4
+    span:
+    - body
+    - 2830
+    - 2830
+  label: 正宗分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0570_X_001-mulu-5
+    span:
+    - body
+    - 2830
+    - 2830
+  label: 文殊章
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0570_X_001-mulu-6
+    span:
+    - body
+    - 6287
+    - 6287
+  label: 普賢章
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0570_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 6616
+  label: 大方廣圓覺脩多羅了義經近釋卷二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0570_X_002-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 普眼章
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0570_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 7493
+  label: 大方廣圓覺脩多羅了義經近釋卷三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0570_X_003-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 金剛藏章
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0570_X_003-mulu-2
+    span:
+    - body
+    - 3411
+    - 3411
+  label: 彌勒章
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0570_X_004-juan-start
+    span:
+    - body
+    - 0
+    - 5866
+  label: 大方廣圓覺脩多羅了義經近釋卷四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0570_X_004-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 清淨慧章
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0570_X_004-mulu-2
+    span:
+    - body
+    - 3347
+    - 3347
+  label: 威德章
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0570_X_005-juan-start
+    span:
+    - body
+    - 0
+    - 7108
+  label: 大方廣圓覺脩多羅了義經近釋卷五
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0570_X_005-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 辨音章
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0570_X_005-mulu-2
+    span:
+    - body
+    - 2591
+    - 2591
+  label: 淨諸業障章
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0570_X_006-juan-start
+    span:
+    - body
+    - 0
+    - 6983
+  label: 大方廣圓覺脩多羅了義經近釋卷六
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0570_X_006-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 普覺章
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0570_X_006-mulu-2
+    span:
+    - body
+    - 2960
+    - 2960
+  label: 圓覺章
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0570_X_006-mulu-3
+    span:
+    - body
+    - 5277
+    - 5277
+  label: 流通分
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0570_X_006-mulu-4
+    span:
+    - body
+    - 5277
+    - 5277
+  label: 賢善首章
+  type: mulu
+  level: 1
+hash: sha256:eb4ad8ad6d84043f37c5217fd81dfe9e2685c8e292d3cd0d672f482a9a43839c
