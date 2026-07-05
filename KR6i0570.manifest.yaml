@@ -22,19 +22,20 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0570_000.yaml, hash: 'sha256:115acecd2e8ba262bf54a10569474419e5712507df7e12e3ab4ae184d3858ef7'}
-  - {seq: 1, filename: KR6i0570_001.yaml, hash: 'sha256:09a28a7c3d232cc1f8e3da4e702c6b3e4854be1a44facd0a613dc05f94c3c35d'}
-  - {seq: 2, filename: KR6i0570_002.yaml, hash: 'sha256:99bea4818779f0a5652be36f469fe936c1bfdb27987d7d341d0a126ff809aef6'}
-  - {seq: 3, filename: KR6i0570_003.yaml, hash: 'sha256:15c30c470a08c02ff9b207fab59cb8aa98946e408e4984ec9bd2a690ef95543a'}
-  - {seq: 4, filename: KR6i0570_004.yaml, hash: 'sha256:66d5ea960a10a2f82519105426dcb4b20ed9adf56cc89cb3044c6b3f19921e15'}
-  - {seq: 5, filename: KR6i0570_005.yaml, hash: 'sha256:17ba3a3c3e3bdc2ce78a36c97d44801d4b4aebd14e0d5be7fb1f39cf2f5ce26e'}
-  - {seq: 6, filename: KR6i0570_006.yaml, hash: 'sha256:b49582682e0f0abf657730d3ad830076710764ddac195e0ddc98ccdd61bbd1c9'}
+  - {seq: 1, filename: KR6i0570_001.yaml, hash: 'sha256:f3f3fb3d3ab03b93c576d4084535a344d986aff4d0478ca88c64bdf5762a63f7'}
+  - {seq: 2, filename: KR6i0570_002.yaml, hash: 'sha256:0a2416f9bae55002541f413b5a178c5da21441ce90da948407471d272b55a008'}
+  - {seq: 3, filename: KR6i0570_003.yaml, hash: 'sha256:d8bf2258fdc0033e6f6866770ef292964f172722086b0bf14fca0290c1a0cf76'}
+  - {seq: 4, filename: KR6i0570_004.yaml, hash: 'sha256:23e9a695618013800e86903dc73e046be7a4cb722ce0a57a877f9ac0ece59288'}
+  - {seq: 5, filename: KR6i0570_005.yaml, hash: 'sha256:9df186807df88fda3641c4121485f79c828e2192c44dc3d6a6f136e2c3a95e77'}
+  - {seq: 6, filename: KR6i0570_006.yaml, hash: 'sha256:e3e47ad60bee20a7231745fe7080b2af2394ff1144696ad2bf3929c8ac2f9187'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0570_001.markers.yaml, hash: 'sha256:2a91d8f4a493dd597f4c937de8664d4a84470f27b7205a8199942d532eab37db'}
-  - {seq: 2, role: markers, filename: assets/KR6i0570_002.markers.yaml, hash: 'sha256:bcb6c4b3199a3115a5701af903b16e5fff8ea6da3dde0a6b3b5aec2cfad46157'}
-  - {seq: 3, role: markers, filename: assets/KR6i0570_003.markers.yaml, hash: 'sha256:cfc5fcda3133b25360f378b0871f1efb8db4ff128750e2b0248cc9948b157e3f'}
-  - {seq: 4, role: markers, filename: assets/KR6i0570_004.markers.yaml, hash: 'sha256:b58e46f88d70c65fd84c654364798051676cc8286701e9949f5d92edac027946'}
-  - {seq: 5, role: markers, filename: assets/KR6i0570_005.markers.yaml, hash: 'sha256:77af8f67b63e001d041715cb101ddb96f18a5a32e440fe7361056ea81c7cb790'}
-  - {seq: 6, role: markers, filename: assets/KR6i0570_006.markers.yaml, hash: 'sha256:1b03b4d968ab93fe1a1f49f4b239d17d946acf068bcc6d18fbaefeffa3df692c'}
+  - {seq: 0, role: markers, filename: assets/KR6i0570_000.markers.yaml, hash: 'sha256:7de53404026ec90a544db745414e44f5ba4e36bb6cdb27731bbe21dc9180db34'}
+  - {seq: 1, role: markers, filename: assets/KR6i0570_001.markers.yaml, hash: 'sha256:98ec426a63316e52717396462a8cf457a81f0a736a9410ae27ababededa56be9'}
+  - {seq: 2, role: markers, filename: assets/KR6i0570_002.markers.yaml, hash: 'sha256:7c0bc45c0c68ecfe01f65d22bc3c9f3786df4dc1851f50d9c4c13a71780432d4'}
+  - {seq: 3, role: markers, filename: assets/KR6i0570_003.markers.yaml, hash: 'sha256:d3570bd648f8f461b2c01a3bbea25c25a346d34debb4b50bc1193057b0c37add'}
+  - {seq: 4, role: markers, filename: assets/KR6i0570_004.markers.yaml, hash: 'sha256:3474c1b46a9a4fa8c24fb27851683215035290b53ac60de198130ca9a17711fb'}
+  - {seq: 5, role: markers, filename: assets/KR6i0570_005.markers.yaml, hash: 'sha256:ee7d0f7f272eb8dc2551cb802b7a7b4a97859adf80583d8e976778d38fed0844'}
+  - {seq: 6, role: markers, filename: assets/KR6i0570_006.markers.yaml, hash: 'sha256:66c7afe9a5ca47ec685621ec11ee610aa30fd5c5cb1714d9a45028c8a07ebad5'}
 table_of_contents:
 - ref:
     seq: 1
@@ -266,7 +267,4 @@ table_of_contents:
   label: 賢善首章
   type: mulu
   level: 1
-hash: sha256:cc4275b9be590cb8734e06c62b511f7000d520ccd9a03eaad7dcb6a6131e2213
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:d83f9b87e1de946176a472f90272baa111a25a5545ed8194296fd0778ad74acd
