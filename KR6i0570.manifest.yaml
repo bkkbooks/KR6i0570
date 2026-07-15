@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0570/v1
 canonical_location: https://kanripo.org/bkk/KR6i0570/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 圓覺經近釋
   identifiers:
@@ -22,20 +22,20 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0570_000.yaml, hash: 'sha256:115acecd2e8ba262bf54a10569474419e5712507df7e12e3ab4ae184d3858ef7'}
-  - {seq: 1, filename: KR6i0570_001.yaml, hash: 'sha256:f3f3fb3d3ab03b93c576d4084535a344d986aff4d0478ca88c64bdf5762a63f7'}
-  - {seq: 2, filename: KR6i0570_002.yaml, hash: 'sha256:0a2416f9bae55002541f413b5a178c5da21441ce90da948407471d272b55a008'}
-  - {seq: 3, filename: KR6i0570_003.yaml, hash: 'sha256:d8bf2258fdc0033e6f6866770ef292964f172722086b0bf14fca0290c1a0cf76'}
-  - {seq: 4, filename: KR6i0570_004.yaml, hash: 'sha256:23e9a695618013800e86903dc73e046be7a4cb722ce0a57a877f9ac0ece59288'}
-  - {seq: 5, filename: KR6i0570_005.yaml, hash: 'sha256:9df186807df88fda3641c4121485f79c828e2192c44dc3d6a6f136e2c3a95e77'}
-  - {seq: 6, filename: KR6i0570_006.yaml, hash: 'sha256:e3e47ad60bee20a7231745fe7080b2af2394ff1144696ad2bf3929c8ac2f9187'}
+  - {seq: 1, filename: KR6i0570_001.yaml, hash: 'sha256:9d9d9492bc44d640d4da166fad874e1f2666babf57278efea165632294a9ad67'}
+  - {seq: 2, filename: KR6i0570_002.yaml, hash: 'sha256:f3ffae69af55f486c0589ce36cdd7a87f7a720b9320194914179603129529d85'}
+  - {seq: 3, filename: KR6i0570_003.yaml, hash: 'sha256:a5d61f69486e692c10254c09c205872cd6df61a62e0881d2957bd55b20674c52'}
+  - {seq: 4, filename: KR6i0570_004.yaml, hash: 'sha256:97de84694239bd7a88c11fa395b1d78369c625fee1cda3b8f9f866a9b7f45135'}
+  - {seq: 5, filename: KR6i0570_005.yaml, hash: 'sha256:4985a7fc7a8f92d3d3af1967aa512e1e2b94255c2f53c8bf07397b9acc0cca6e'}
+  - {seq: 6, filename: KR6i0570_006.yaml, hash: 'sha256:54d050e25fddef17f39cdb42ffcfea7a22b587b5381c16a4f00564b64e288f54'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0570_000.markers.yaml, hash: 'sha256:7de53404026ec90a544db745414e44f5ba4e36bb6cdb27731bbe21dc9180db34'}
-  - {seq: 1, role: markers, filename: assets/KR6i0570_001.markers.yaml, hash: 'sha256:98ec426a63316e52717396462a8cf457a81f0a736a9410ae27ababededa56be9'}
-  - {seq: 2, role: markers, filename: assets/KR6i0570_002.markers.yaml, hash: 'sha256:7c0bc45c0c68ecfe01f65d22bc3c9f3786df4dc1851f50d9c4c13a71780432d4'}
-  - {seq: 3, role: markers, filename: assets/KR6i0570_003.markers.yaml, hash: 'sha256:d3570bd648f8f461b2c01a3bbea25c25a346d34debb4b50bc1193057b0c37add'}
-  - {seq: 4, role: markers, filename: assets/KR6i0570_004.markers.yaml, hash: 'sha256:3474c1b46a9a4fa8c24fb27851683215035290b53ac60de198130ca9a17711fb'}
-  - {seq: 5, role: markers, filename: assets/KR6i0570_005.markers.yaml, hash: 'sha256:ee7d0f7f272eb8dc2551cb802b7a7b4a97859adf80583d8e976778d38fed0844'}
-  - {seq: 6, role: markers, filename: assets/KR6i0570_006.markers.yaml, hash: 'sha256:66c7afe9a5ca47ec685621ec11ee610aa30fd5c5cb1714d9a45028c8a07ebad5'}
+  - {seq: 1, role: markers, filename: assets/KR6i0570_001.markers.yaml, hash: 'sha256:858dceee989ec6c37c79613ab43c88a2b11c3689359f49f0e01a438c74e93f56'}
+  - {seq: 2, role: markers, filename: assets/KR6i0570_002.markers.yaml, hash: 'sha256:91b364bcfe604fbd6231d6807246a7180b8abaa7288ddca2d5b7ebc4412df98b'}
+  - {seq: 3, role: markers, filename: assets/KR6i0570_003.markers.yaml, hash: 'sha256:bbd8c372c87f3b477f711e581509af509709d2e40a8eb0bcde0f7801f9eccf97'}
+  - {seq: 4, role: markers, filename: assets/KR6i0570_004.markers.yaml, hash: 'sha256:7108c17a59506778ad99d5f59f1894edb3c91167164ba4efcb024223f5ad8acd'}
+  - {seq: 5, role: markers, filename: assets/KR6i0570_005.markers.yaml, hash: 'sha256:8870f055a315f0ce35cd8c7ed1bee78340039e7d89e717fdfe5b285bdf3da02b'}
+  - {seq: 6, role: markers, filename: assets/KR6i0570_006.markers.yaml, hash: 'sha256:5d07a92a5213138d861ec22854134c499ad12b99a9710ba45bfaf135d65ab0b0'}
 table_of_contents:
 - ref:
     seq: 1
@@ -267,4 +267,7 @@ table_of_contents:
   label: 賢善首章
   type: mulu
   level: 1
-hash: sha256:d83f9b87e1de946176a472f90272baa111a25a5545ed8194296fd0778ad74acd
+hash: sha256:a599912e71dbbbdba33272a001ec68e6d0e03285f10521f93832660993a2c1bf
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
